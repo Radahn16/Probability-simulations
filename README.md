@@ -1,1 +1,1 @@
-Monte Carlo simulations of classic probability problems, written in python while working through Blitzstein and Hwang's 'Introduction to Probability'.
+Monte Carlo simulations of classic probability problems, written in python while working through Blitzstein and Hwang's 'Introduction to Probability' and Xinfeng Zhou's 'A Practical Guide to Quantitative Finance Interviews'.
